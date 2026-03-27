@@ -6,9 +6,10 @@ Commodore 64 emulator for the browser and Node.js.
 
 - [Project Overview](PROJECT_OVERVIEW)
 - [Audio Engine](AUDIO_ENGINE)
-- [Headless Running](HEADLESS_RUNNING)
-- [Headless Input API](HEADLESS_INPUT)
 - [Changelog & Releases](CHANGELOG_RELEASES)
+- [Headless Input API](HEADLESS_INPUT)
+- [Headless Running](HEADLESS_RUNNING)
+- [Project](Project)
+- [Overview](Overview)
 - [Wiki Publishing](WIKI_PUBLISHING)
 - [Changelog](CHANGELOG)
-- [Project Overview — C64 Ready](Project%20Overview)
