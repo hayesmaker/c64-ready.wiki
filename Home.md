@@ -11,5 +11,6 @@ Commodore 64 emulator for the browser and Node.js.
 - [Headless Running](HEADLESS_RUNNING)
 - [Project](Project)
 - [Overview](Overview)
+- [WebRTC Streaming Plan](WEBRTC_PLAN)
 - [Wiki Publishing](WIKI_PUBLISHING)
 - [Changelog](CHANGELOG)
