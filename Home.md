@@ -13,4 +13,4 @@ Commodore 64 emulator for the browser and Node.js.
 - [Troubleshooting Input Lag (C64-Live)](TROUBLESHOOTING_INPUT_LAG)
 - [WebRTC Streaming Plan](WEBRTC_PLAN)
 - [Wiki Publishing](WIKI_PUBLISHING)
-- [Changelog](CHANGELOG)
+- [Changelog](CHANGELOG)
