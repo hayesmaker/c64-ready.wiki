@@ -5,6 +5,7 @@ Commodore 64 emulator for the browser and Node.js.
 ## Documentation
 
 - [Project Overview](PROJECT_OVERVIEW)
+- [Agent CLI (`c64-agent`)](AGENT_CLI)
 - [Audio Engine](AUDIO_ENGINE)
 - [Changelog & Releases](CHANGELOG_RELEASES)
 - [Cheevos Development](CHEEVOS_DEVELOPMENT)
